@@ -1,9 +1,12 @@
 :root {
     --bg-primary-color: #1b1b1b;
+    --bg-button-color: #ededed;
     --bg-secondary-color: #505050;
-    --bg-active-color: #8b3e3e;
+    --bg-danger-color: #f01e1e;
+    --bg-success-color: #21be5d;
 
     --text-primary-color: #fafafa;
+    --text-actual-color: #000000;
     --text-secondary-color: #544db6;
 
     --spacing-xs: 4px;

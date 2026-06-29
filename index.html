@@ -1,13 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Image Editor</title>
-    <link rel="stylesheet" href="theme.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+    <main class="editor-dashboard">
+        <section class="image-container">
+            <div class="top">
+                <label for="image-input" class="btn">
+                    Choose Image
+                    <input type="file" id="image-input" accept="image/*" hidden>
+                </label>
+                <button id="reset" class="btn">Reset</button>
+                <button id="download" class="btn">Download</button>
+            </div>
+            <div class="bottom">
+                <div class="image-preview">
+                    <i class="ri-image-line"></i>
+                    <p>No image Chosen</p>
+                </div>
+            </div>
+        </section>
+        <section class="filter-container">
+            <h2>Filters</h2>
+            <div class="filters-group">
+                <div class="filter">
+                    <p>Brightness</p>
+                    <input name="brightness" type="range" min="0" max="200" value="100">
+                </div>
+            </div>
+        </section>
+    </main>
     <script src="script.js"></script>
 </body>
+
 </html>
