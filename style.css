@@ -14,21 +14,6 @@ body {
     height: 100%;
 }
 
-ul li {
-    list-style: none;
-}
-
-li a {
-    text-decoration: none;
-    color: #000;
-}
-
-img {
-    object-fit: cover;
-    height: 100%;
-    width: 100%;
-}
-
 main.editor-dashboard {
     display: flex;
     gap: var(--spacing-2xl);
@@ -87,25 +72,23 @@ main .image-container .bottom {
     justify-content: center;
     align-items: center;
     width: 100%;
-    height: 100%;
+    height: 90%;
     padding: var(--spacing-lg);
-    /* aspect-ratio: 5/3; */
     background-color: var(--bg-secondary-color);
 }
 
-.image-preview {
+.placeholder {
     display: flex;
     flex-direction: column;
     align-items: center;
     opacity: 0.6;
-    background-color: rebeccapurple;
 }
 
-.image-preview i {
+.placeholder i {
     font-size: 7rem;
 }
 
-.image-preview p {
+.placeholder p {
     font-size: var(--size-xl);
 }
 
@@ -117,10 +100,11 @@ main .image-container .bottom {
 .filters-group {
     display: flex;
     flex-direction: column;
-    gap: var(--spacing-md);
+    gap: var(--spacing-sm);
 }
 
 .filter p {
+    text-transform: capitalize;
     font-size: var(--size-lg);
 }
 
@@ -138,18 +122,44 @@ main .image-container .bottom {
 
 .filter input::-webkit-slider-runnable-track {
     width: 100%;
-    height: 6px;
-    background: linear-gradient(to right, #10b981 var(--progress, 50%), #e2e8f0 var(--progress, 50%));
+    height: 4px;
+    background: #fff;
+    /* background: linear-gradient(to right, #10b981 var(--progress, 50%), #e2e8f0 var(--progress, 50%)); */
     border-radius: var(--radius-sm);
 }
 
 .filter input::-webkit-slider-thumb {
     -webkit-appearance: none;
     appearance: none;
-    margin-top: -7px;
+    margin-top: -8px;
     height: 20px;
     width: 20px;
     border-radius: 50%;
     background: #007bff;
     border: 2px solid #fff;
+}
+
+canvas.image-preview {
+    display: none;
+}
+
+.portrait {
+    aspect-ratio: 9/16;
+    height: 100%;
+}
+
+.landscape {
+    aspect-ratio: 16/9;
+    width: 100%;
+}
+
+.presets-group h2 {
+    margin-bottom: var(--spacing-md);
+}
+
+.presets-group .btn {
+    color: var(--text-actual-color);
+    padding: var(--spacing-sm) var(--spacing-md);
+    margin-left: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
 }
